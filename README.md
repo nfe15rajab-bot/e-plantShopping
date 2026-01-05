@@ -1,1 +1,3 @@
 # coding-project-template
+Project Overview
+Paradise Nursery is a responsive e-commerce web application designed for plant enthusiasts to explore and purchase a variety of houseplants. Built using React and styled with modern CSS, the application features a seamless user journey from a welcoming landing page to a functional shopping experience. Key functionalities include a categorized product gallery, a dynamic shopping cart system where users can add or remove items, and an automated total cost calculator. This project demonstrates core front-end development principles, including state management, component-based architecture, and intuitive UI/UX design tailored for a "green" lifestyle.
